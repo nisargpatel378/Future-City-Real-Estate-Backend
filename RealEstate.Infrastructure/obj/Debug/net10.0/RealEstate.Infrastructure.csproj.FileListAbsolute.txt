@@ -1,0 +1,17 @@
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Infrastructure\bin\Debug\net10.0\RealEstate.Infrastructure.deps.json
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Infrastructure\bin\Debug\net10.0\RealEstate.Infrastructure.runtimeconfig.json
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Infrastructure\bin\Debug\net10.0\RealEstate.Infrastructure.dll
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Infrastructure\bin\Debug\net10.0\RealEstate.Infrastructure.pdb
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Infrastructure\bin\Debug\net10.0\RealEstate.Core.dll
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Infrastructure\bin\Debug\net10.0\RealEstate.Core.pdb
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Infrastructure\obj\Debug\net10.0\RealEstate.Infrastructure.csproj.AssemblyReference.cache
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Infrastructure\obj\Debug\net10.0\RealEstate.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Infrastructure\obj\Debug\net10.0\RealEstate.Infrastructure.AssemblyInfoInputs.cache
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Infrastructure\obj\Debug\net10.0\RealEstate.Infrastructure.AssemblyInfo.cs
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Infrastructure\obj\Debug\net10.0\RealEstate.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Infrastructure\obj\Debug\net10.0\RealEsta.54FC12BD.Up2Date
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Infrastructure\obj\Debug\net10.0\RealEstate.Infrastructure.dll
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Infrastructure\obj\Debug\net10.0\refint\RealEstate.Infrastructure.dll
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Infrastructure\obj\Debug\net10.0\RealEstate.Infrastructure.pdb
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Infrastructure\obj\Debug\net10.0\RealEstate.Infrastructure.genruntimeconfig.cache
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Infrastructure\obj\Debug\net10.0\ref\RealEstate.Infrastructure.dll

@@ -1,0 +1,93 @@
+# .gitignore for RealEstatePortal/backend
+# Targets Visual Studio, .NET (including .NET 10), common editors and tooling
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+*.sln.iml
+
+# Build results
+artifacts/
+
+# Publish output
+publish/
+**/publish/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/packages/
+project.lock.json
+project.fragment.lock.json
+
+# Dotnet artifacts
+*.dotCover
+*.ncrunch*
+*.vspscc
+
+# Logs
+logs/
+
+# Local environment and secrets
+appsettings.*.Local.json
+appsettings.*.local.json
+secrets.json
+secrets.*.json
+secrets*.xml
+*.usersecrets
+
+# Certificate and key files
+*.pfx
+*.key
+*.pem
+*.cer
+
+# Database files
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Containers / Docker
+docker-compose.override.yml
+
+# Node/npm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+*.tmp
+*.temp
+
+# Generated files
+*.generated.cs
+
+# Test result files
+TestResults/
+*.trx
+
+# Rider/IDE caches
+.idea/
+.idea/*
+
+# Azure / publish profiles
+PublishProfiles/
+*.Publish.xml

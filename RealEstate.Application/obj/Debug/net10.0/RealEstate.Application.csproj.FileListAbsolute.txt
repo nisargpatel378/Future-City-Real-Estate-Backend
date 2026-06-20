@@ -1,0 +1,17 @@
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Application\bin\Debug\net10.0\RealEstate.Application.deps.json
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Application\bin\Debug\net10.0\RealEstate.Application.dll
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Application\bin\Debug\net10.0\RealEstate.Application.pdb
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Application\bin\Debug\net10.0\RealEstate.Core.dll
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Application\bin\Debug\net10.0\RealEstate.Infrastructure.dll
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Application\bin\Debug\net10.0\RealEstate.Core.pdb
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Application\bin\Debug\net10.0\RealEstate.Infrastructure.pdb
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Application\obj\Debug\net10.0\RealEstate.Application.csproj.AssemblyReference.cache
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Application\obj\Debug\net10.0\RealEstate.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Application\obj\Debug\net10.0\RealEstate.Application.AssemblyInfoInputs.cache
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Application\obj\Debug\net10.0\RealEstate.Application.AssemblyInfo.cs
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Application\obj\Debug\net10.0\RealEstate.Application.csproj.CoreCompileInputs.cache
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Application\obj\Debug\net10.0\RealEsta.ABD55878.Up2Date
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Application\obj\Debug\net10.0\RealEstate.Application.dll
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Application\obj\Debug\net10.0\refint\RealEstate.Application.dll
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Application\obj\Debug\net10.0\RealEstate.Application.pdb
+D:\Antigravity Projects\RealEstatePortal\backend\RealEstate.Application\obj\Debug\net10.0\ref\RealEstate.Application.dll
