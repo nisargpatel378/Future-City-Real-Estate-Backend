@@ -1,7 +1,21 @@
 # .gitignore for RealEstatePortal/backend
 # Targets Visual Studio, .NET (including .NET 10), common editors and tooling
 
-# Visual Studio
+# ============================================================
+# COMPILED OUTPUT — NEVER COMMIT
+# ============================================================
+bin/
+obj/
+Debug/
+Release/
+*.pdb
+*.dll
+*.exe
+*.cache
+
+# ============================================================
+# VISUAL STUDIO IDE FILES
+# ============================================================
 .vs/
 *.suo
 *.user
@@ -11,33 +25,55 @@
 # Visual Studio Code
 .vscode/
 
-# Rider
+# JetBrains Rider
 .idea/
 *.sln.iml
 
-# Build results
+# ============================================================
+# BUILD & PUBLISH OUTPUT
+# ============================================================
 artifacts/
-
-# Publish output
 publish/
 **/publish/
+out/
 
-# NuGet
+# ============================================================
+# NUGET
+# ============================================================
 *.nupkg
 packages/
 .nuget/packages/
 project.lock.json
 project.fragment.lock.json
 
-# Dotnet artifacts
+# ============================================================
+# TEST RESULTS
+# ============================================================
+TestResults/
+coverage/
+*.trx
+*.coveragexml
+
+# ============================================================
+# DOTNET TOOL ARTIFACTS
+# ============================================================
 *.dotCover
 *.ncrunch*
 *.vspscc
 
-# Logs
+# ============================================================
+# LOGS & TEMP
+# ============================================================
 logs/
+*.log
+*.tmp
+*.temp
+*.jfm
+*.dbmdl
 
-# Local environment and secrets
+# ============================================================
+# SECRETS & LOCAL CONFIG — NEVER COMMIT
+# ============================================================
 appsettings.*.Local.json
 appsettings.*.local.json
 secrets.json
@@ -45,13 +81,17 @@ secrets.*.json
 secrets*.xml
 *.usersecrets
 
-# Certificate and key files
+# ============================================================
+# CERTIFICATE & KEY FILES
+# ============================================================
 *.pfx
 *.key
 *.pem
 *.cer
 
-# Database files
+# ============================================================
+# DATABASE FILES
+# ============================================================
 *.mdf
 *.ldf
 *.db
@@ -60,34 +100,33 @@ secrets*.xml
 *.db-shm
 *.db-wal
 
-# OS files
+# ============================================================
+# OS FILES
+# ============================================================
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Containers / Docker
+# ============================================================
+# CONTAINERS / DOCKER
+# ============================================================
 docker-compose.override.yml
 
-# Node/npm
+# ============================================================
+# GENERATED SOURCE FILES (runtime-generated code must not exist)
+# ============================================================
+*.generated.cs
+
+# ============================================================
+# NODE / NPM (if any frontend tooling in backend folder)
+# ============================================================
 node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# Temporary files
-*.tmp
-*.temp
-
-# Generated files
-*.generated.cs
-
-# Test result files
-TestResults/
-*.trx
-
-# Rider/IDE caches
-.idea/
-.idea/*
-
-# Azure / publish profiles
+# ============================================================
+# AZURE / PUBLISH PROFILES
+# ============================================================
 PublishProfiles/
 *.Publish.xml
