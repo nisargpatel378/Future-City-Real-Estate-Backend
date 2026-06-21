@@ -93,8 +93,14 @@ using (var scope = app.Services.CreateScope())
     }
 }
 
+// Swagger — available in all environments for this project (can be gated to Development only if needed)
 app.UseSwagger();
-app.UseSwaggerUI(c => c.SwaggerEndpoint("/swagger/v1/swagger.json", "Real Estate API v1"));
+app.UseSwaggerUI(c =>
+{
+    c.SwaggerEndpoint("/swagger/v1/swagger.json", "Real Estate API v1");
+    c.RoutePrefix = "swagger";
+});
+
 app.UseStaticFiles();
 app.UseCors("AllowFrontend");
 app.UseAuthentication();
