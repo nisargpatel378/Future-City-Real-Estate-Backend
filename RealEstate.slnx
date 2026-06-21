@@ -1,6 +1,8 @@
 <Solution>
-  <Project Path="RealEstate.API/RealEstate.API.csproj" />
-  <Project Path="RealEstate.Application/RealEstate.Application.csproj" />
-  <Project Path="RealEstate.Core/RealEstate.Core.csproj" />
-  <Project Path="RealEstate.Infrastructure/RealEstate.Infrastructure.csproj" />
+  <Folder Name="/src/">
+    <Project Path="RealEstate.API/RealEstate.API.csproj" />
+    <Project Path="RealEstate.Application/RealEstate.Application.csproj" />
+    <Project Path="RealEstate.Core/RealEstate.Core.csproj" />
+    <Project Path="RealEstate.Infrastructure/RealEstate.Infrastructure.csproj" />
+  </Folder>
 </Solution>
